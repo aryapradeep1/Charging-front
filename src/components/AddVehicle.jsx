@@ -1,5 +1,6 @@
 import axios from "axios";
 import React, { useState } from "react";
+import NaviBar from "./NaviBar";
 
 
 const AddVehicle = () => {
@@ -66,6 +67,7 @@ const AddVehicle = () => {
    
 
       <div className="container mt-4">
+        <NaviBar/>
         <div className="row">
           <div className="col-12">
 

@@ -1,5 +1,6 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
+import NaviBar from "./NaviBar";
 
 
 const ViewVehicle = () => {
@@ -20,7 +21,7 @@ const ViewVehicle = () => {
 
     return (
         <div>
-
+<NaviBar/>
           
 
             <div className="container mt-5">
